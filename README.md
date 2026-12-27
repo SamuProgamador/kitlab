@@ -29,7 +29,7 @@ Contributions, suggestions and improvements are welcome!
 
 ## 🅱️ TRY THE BETA NOW!
 
-🌐 ### https://ezkitlab.netlify.app
+🌐 ## https://ezkitlab.netlify.app
 
 
 ---
